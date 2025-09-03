@@ -1,0 +1,23 @@
+# Virtual envs
+.venv/
+venv/
+env/
+blog-env/
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Local env & DB files
+.env
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+blog.db
